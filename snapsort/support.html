@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support and FAQ for SnapSort, a private on-device screenshot organizer for iPhone.">
+  <title>SnapSort Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f5fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #667085;
+      --accent: #5b5bf6;
+      --accent-soft: #ecedff;
+      --border: #e4e7ef;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #080a10;
+        --card: #151925;
+        --text: #f4f6fb;
+        --muted: #9aa4b8;
+        --accent: #818cf8;
+        --accent-soft: #23264a;
+        --border: #272d3d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 820px; margin: 0 auto; padding: 28px 20px 56px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .logo {
+      width: 46px; height: 46px; border-radius: 14px; background: linear-gradient(135deg, #5b5bf6, #9333ea);
+      display: grid; place-items: center; color: white; font-weight: 800; font-size: 20px;
+    }
+    .brand strong { font-size: 21px; letter-spacing: -0.02em; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; margin-left: 14px; }
+    nav a:hover { text-decoration: underline; }
+    h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.03em; }
+    .lead { color: var(--muted); font-size: 17px; margin: 0 0 26px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 20px; margin: 14px 0; }
+    .card h2 { margin: 0 0 8px; font-size: 18px; }
+    .card p, .card li { color: var(--muted); margin: 6px 0; }
+    .card strong { color: var(--text); }
+    .contact { background: var(--accent-soft); border-color: transparent; }
+    .contact a { color: var(--accent); font-weight: 650; }
+    footer { margin-top: 30px; color: var(--muted); font-size: 13px; text-align: center; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    code { background: var(--accent-soft); padding: 2px 6px; border-radius: 6px; color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="./support.html">
+        <span class="logo" aria-hidden="true">S</span>
+        <strong>SnapSort</strong>
+      </a>
+      <nav aria-label="Site links">
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy Policy</a>
+      </nav>
+    </header>
+
+    <h1>SnapSort Support</h1>
+    <p class="lead">Quick answers and contact information for SnapSort, the private on-device screenshot organizer for iPhone.</p>
+
+    <div class="card contact">
+      <h2>Contact us</h2>
+      <p>Need help, found a bug, or have feedback? Email <a href="mailto:abanwang@163.com">abanwang@163.com</a>.</p>
+      <!-- Replace abanwang@163.com with your real support email before publishing. -->
+      <p>Please include your iPhone model, iOS version, and a short description of the issue. Do not send screenshots or personal data unless you choose to.</p>
+    </div>
+
+    <section class="card" aria-labelledby="getting-started">
+      <h2 id="getting-started">Getting started</h2>
+      <ul>
+        <li><strong>Which screenshots does SnapSort find?</strong> SnapSort uses Apple PhotoKit to find photos marked by iOS as screenshots. It does not index normal camera photos or videos.</li>
+        <li><strong>Why do I need Photo Library access?</strong> Access is required to find screenshots and load them for on-device text recognition and display. You can grant access to selected photos or change access at any time in iOS Settings.</li>
+        <li><strong>Does SnapSort upload my screenshots?</strong> No. There is no SnapSort account or server, and all OCR, classification, search, and duplicate detection run on your iPhone.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="ocr-search">
+      <h2 id="ocr-search">Text recognition, search, and categories</h2>
+      <ul>
+        <li><strong>Why is text recognition taking a while?</strong> Each screenshot is decoded and analyzed on-device. SnapSort processes up to two screenshots at a time; pending screenshots resume when you return to the app.</li>
+        <li><strong>How do I change OCR languages or accuracy?</strong> Open <em>Settings → OCR Settings</em>. You can choose recognition languages, switch between Accurate and Fast, or run Recognize All again.</li>
+        <li><strong>How can I fix a wrong category?</strong> Open any screenshot's detail page and choose the correct category manually. Your manual choice is kept on that screenshot. Free-text classification is based on transparent local rules and shows a confidence level.</li>
+        <li><strong>How do I search Chinese, Japanese, or Korean?</strong> Type any short word or phrase from the screenshot. Matching text is highlighted in search results.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="duplicates-data">
+      <h2 id="duplicates-data">Duplicates, tags, and local data</h2>
+      <ul>
+        <li><strong>Does removing an index entry delete my photo?</strong> No. Removing from SnapSort's index deletes only SnapSort's OCR text, category, and tags. The original screenshot stays in Photos.</li>
+        <li><strong>How do I clear search history or erase local data?</strong> Open <em>Settings → Data Management</em>. You can rebuild the search index, restore hidden screenshots, clear search history, or erase local SnapSort data.</li>
+        <li><strong>How many custom tags can I create?</strong> The free version includes up to 5 custom tags. SnapSort Pro removes the tag limit.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="pro">
+      <h2 id="pro">SnapSort Pro and purchases</h2>
+      <ul>
+        <li><strong>What does Pro unlock?</strong> SnapSort Pro is a one-time, non-consumable purchase that unlocks classification insights, unlimited custom tags, batch management, similar duplicate detection with sensitivity control, and JSON export of OCR text and metadata.</li>
+        <li><strong>How do I restore a purchase?</strong> Open <em>Settings → SnapSort Pro</em> and tap <strong>Restore Purchases</strong> while signed in with the same Apple Account used for the purchase.</li>
+        <li><strong>Is it a subscription?</strong> No. SnapSort Pro is a one-time purchase with no recurring charges.</li>
+        <li><strong>Purchases are verified by the App Store.</strong> SnapSort never receives your payment details and does not provide fake unlock controls.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>SnapSort support · <a href="./privacy.html">Privacy Policy</a></p>
+    </footer>
+  </main>
+</body>
+</html>
