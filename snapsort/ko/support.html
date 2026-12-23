@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SnapSort 지원 및 FAQ. iPhone에서 로컬로 처리되는 개인정보 보호 중심 스크린샷 정리 앱입니다.">
+  <title>SnapSort 지원</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f5fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #667085;
+      --accent: #5b5bf6;
+      --accent-soft: #ecedff;
+      --border: #e4e7ef;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #080a10;
+        --card: #151925;
+        --text: #f4f6fb;
+        --muted: #9aa4b8;
+        --accent: #818cf8;
+        --accent-soft: #23264a;
+        --border: #272d3d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 820px; margin: 0 auto; padding: 28px 20px 56px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .logo {
+      width: 46px; height: 46px; border-radius: 14px; background: linear-gradient(135deg, #5b5bf6, #9333ea);
+      display: grid; place-items: center; color: white; font-weight: 800; font-size: 20px;
+    }
+    .brand strong { font-size: 21px; letter-spacing: -0.02em; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; margin-left: 14px; }
+    nav a:hover { text-decoration: underline; }
+    h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.03em; }
+    .lead { color: var(--muted); font-size: 17px; margin: 0 0 26px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 20px; margin: 14px 0; }
+    .card h2 { margin: 0 0 8px; font-size: 18px; }
+    .card p, .card li { color: var(--muted); margin: 6px 0; }
+    .card strong { color: var(--text); }
+    .contact { background: var(--accent-soft); border-color: transparent; }
+    .contact a { color: var(--accent); font-weight: 650; }
+    footer { margin-top: 30px; color: var(--muted); font-size: 13px; text-align: center; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    code { background: var(--accent-soft); padding: 2px 6px; border-radius: 6px; color: var(--text); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="./support.html">
+        <span class="logo" aria-hidden="true">S</span>
+        <strong>SnapSort</strong>
+      </a>
+      <nav aria-label="사이트 링크">
+        <a href="./support.html">지원</a>
+        <a href="./privacy.html">개인정보 처리방침</a>
+      </nav>
+    </header>
+
+    <h1>SnapSort 지원</h1>
+    <p class="lead">SnapSort는 iPhone에서 로컬로 실행되는 개인정보 보호 중심 스크린샷 정리 앱입니다. 자주 묻는 질문과 연락처를 확인하세요.</p>
+
+    <div class="card contact">
+      <h2>문의하기</h2>
+      <p>도움이 필요하거나 버그를 발견했거나 의견이 있으신가요? <a href="mailto:abanwang@163.com">abanwang@163.com</a>으로 이메일을 보내주세요.</p>
+      <p>iPhone 모델, iOS 버전, 문제에 대한 간단한 설명을 포함해 주세요. 원하지 않는 한 스크린샷이나 개인 데이터를 보내지 마세요.</p>
+    </div>
+
+    <section class="card" aria-labelledby="getting-started">
+      <h2 id="getting-started">시작하기</h2>
+      <ul>
+        <li><strong>SnapSort는 어떤 스크린샷을 찾나요?</strong> SnapSort는 Apple PhotoKit을 사용해 iOS가 스크린샷으로 표시한 사진을 찾습니다. 일반 카메라 사진이나 동영상은 색인하지 않습니다.</li>
+        <li><strong>사진 보관함 접근 권한이 필요한 이유는 무엇인가요?</strong> 스크린샷을 찾고 기기 내 텍스트 인식 및 표시를 위해 불러오려면 접근 권한이 필요합니다. iOS 설정에서 언제든지 선택한 사진만 허용하거나 접근 권한을 변경할 수 있습니다.</li>
+        <li><strong>SnapSort가 내 스크린샷을 업로드하나요?</strong> 아니요. SnapSort 계정이나 서버가 없으며 OCR, 분류, 검색, 중복 감지가 모두 iPhone에서 실행됩니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="ocr-search">
+      <h2 id="ocr-search">텍스트 인식, 검색 및 카테고리</h2>
+      <ul>
+        <li><strong>텍스트 인식에 시간이 걸리는 이유는 무엇인가요?</strong> 각 스크린샷은 기기에서 디코딩되고 분석됩니다. SnapSort는 한 번에 최대 두 개의 스크린샷을 처리합니다. 대기 중인 스크린샷은 앱으로 돌아오면 자동으로 재개됩니다.</li>
+        <li><strong>OCR 언어나 정확도를 변경하려면 어떻게 하나요?</strong> 설정 → OCR 설정을 엽니다. 인식 언어를 선택하고 정확과 빠름 사이를 전환하거나 전체 다시 인식을 실행할 수 있습니다.</li>
+        <li><strong>잘못 분류된 카테고리는 어떻게 수정하나요?</strong> 스크린샷의 세부 정보 페이지를 열고 올바른 카테고리를 직접 선택하세요. 수동 선택은 해당 스크린샷에 유지됩니다. 자유 텍스트 분류는 투명한 로컬 규칙을 기반으로 하며 신뢰도를 표시합니다.</li>
+        <li><strong>중국어, 일본어, 한국어는 어떻게 검색하나요?</strong> 스크린샷에 있는 짧은 단어나 구문을 입력하세요. 일치하는 텍스트는 검색 결과에서 강조 표시됩니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="duplicates-data">
+      <h2 id="duplicates-data">중복 항목, 태그 및 로컬 데이터</h2>
+      <ul>
+        <li><strong>색인 항목을 제거하면 사진이 삭제되나요?</strong> 아니요. SnapSort 색인에서 제거하면 SnapSort의 OCR 텍스트, 카테고리, 태그만 삭제됩니다. 원본 스크린샷은 사진 앱에 남아 있습니다.</li>
+        <li><strong>검색 기록을 지우거나 로컬 데이터를 삭제하려면 어떻게 하나요?</strong> 설정 → 데이터 관리를 엽니다. 검색 색인을 재구축하고, 숨긴 스크린샷을 복원하고, 검색 기록을 지우거나 로컬 SnapSort 데이터를 삭제할 수 있습니다.</li>
+        <li><strong>사용자 지정 태그는 몇 개까지 만들 수 있나요?</strong> 무료 버전은 사용자 지정 태그를 최대 5개까지 만들 수 있습니다. SnapSort Pro는 태그 제한을 없앱니다.</li>
+      </ul>
+    </section>
+
+    <section class="card" aria-labelledby="pro">
+      <h2 id="pro">SnapSort Pro 및 구매</h2>
+      <ul>
+        <li><strong>Pro는 무엇을 잠금 해제하나요?</strong> SnapSort Pro는 일회성 비소모성 구매로 분류 인사이트, 무제한 사용자 지정 태그, 일괄 관리, 민감도 조절이 있는 유사 중복 감지, OCR 텍스트 및 메타데이터의 JSON 내보내기를 제공합니다.</li>
+        <li><strong>구매를 복원하려면 어떻게 하나요?</strong> 구매에 사용한 동일한 Apple 계정으로 로그인한 상태에서 설정 → SnapSort Pro를 열고 구매 복원을 탭하세요.</li>
+        <li><strong>구독인가요?</strong> 아니요. SnapSort Pro는 일회성 구매이며 반복 청구가 없습니다.</li>
+        <li><strong>구매는 App Store에서 검증합니다.</strong> SnapSort는 결제 정보를 받지 않으며 가짜 잠금 해제 기능을 제공하지 않습니다.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>SnapSort 지원 · <a href="./privacy.html">개인정보 처리방침</a></p>
+    </footer>
+  </main>
+</body>
+</html>

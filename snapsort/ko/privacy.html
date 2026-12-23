@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SnapSort 개인정보 처리방침. iPhone에서 로컬로 처리되는 개인정보 보호 중심 스크린샷 정리 앱입니다.">
+  <title>SnapSort 개인정보 처리방침</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f5fa;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #667085;
+      --accent: #5b5bf6;
+      --accent-soft: #ecedff;
+      --border: #e4e7ef;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #080a10;
+        --card: #151925;
+        --text: #f4f6fb;
+        --muted: #9aa4b8;
+        --accent: #818cf8;
+        --accent-soft: #23264a;
+        --border: #272d3d;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 820px; margin: 0 auto; padding: 28px 20px 56px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 26px; }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .logo {
+      width: 46px; height: 46px; border-radius: 14px; background: linear-gradient(135deg, #5b5bf6, #9333ea);
+      display: grid; place-items: center; color: white; font-weight: 800; font-size: 20px;
+    }
+    .brand strong { font-size: 21px; letter-spacing: -0.02em; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 600; margin-left: 14px; }
+    nav a:hover { text-decoration: underline; }
+    h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.03em; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 18px; }
+    .lead { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 20px; margin: 14px 0; }
+    .card h2 { margin: 0 0 8px; font-size: 18px; }
+    .card h3 { margin: 14px 0 4px; font-size: 15px; }
+    .card p, .card li { color: var(--muted); margin: 6px 0; }
+    .card strong { color: var(--text); }
+    .card a, footer a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    .card a:hover, footer a:hover { text-decoration: underline; }
+    .contact { background: var(--accent-soft); border-color: transparent; }
+    footer { margin-top: 30px; color: var(--muted); font-size: 13px; text-align: center; }
+    ul { padding-left: 20px; margin: 8px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <a class="brand" href="./privacy.html">
+        <span class="logo" aria-hidden="true">S</span>
+        <strong>SnapSort</strong>
+      </a>
+      <nav aria-label="사이트 링크">
+        <a href="./support.html">지원</a>
+        <a href="./privacy.html">개인정보 처리방침</a>
+      </nav>
+    </header>
+
+    <h1>개인정보 처리방침</h1>
+    <p class="meta">최종 업데이트: 2026년 12월</p>
+    <p class="lead">SnapSort는 계정, 서버, 추적 없이 작동하도록 설계되었습니다. 스크린샷과 인식된 텍스트는 이 iPhone에 남습니다.</p>
+
+    <section class="card" aria-labelledby="data">
+      <h2 id="data">데이터 처리 방식</h2>
+
+      <h3>사진은 보관함에 남습니다</h3>
+      <p>SnapSort는 Apple PhotoKit을 통해 스크린샷을 읽고 자산 식별자, 메타데이터, OCR 텍스트, 지문, 사용자가 추가한 태그만 저장합니다. 이미지는 앱 데이터베이스에 복사되거나 업로드되지 않습니다.</p>
+
+      <h3>OCR 및 분류는 기기에서 실행</h3>
+      <p>텍스트 인식은 이 기기의 Apple Vision 프레임워크를 사용합니다. 카테고리는 투명한 로컬 규칙 엔진에서 결정됩니다. OCR 텍스트나 카테고리 데이터는 iPhone을 떠나지 않습니다.</p>
+
+      <h3>추적 또는 분석 없음</h3>
+      <p>SnapSort에는 타사 SDK, 광고 식별자, 분석 도구, 네트워크 호출이 없습니다. 거부할 항목이 없습니다.</p>
+
+      <h3>내보내기는 사용자가 제어</h3>
+      <p>데이터 내보내기는 내보내기를 탭할 때만 발생합니다. 파일에는 OCR 텍스트와 메타데이터만 포함되며 이미지는 절대 포함되지 않고, 사용자가 선택한 대상으로만 공유됩니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="permissions">
+      <h2 id="permissions">권한</h2>
+      <h3>사진 보관함</h3>
+      <p>스크린샷을 찾고 기기 내 OCR 및 표시를 위해 불러오는 데 사용됩니다. iOS 설정에서 언제든지 선택한 사진만 허용하거나 접근 권한을 철회할 수 있습니다. SnapSort는 카메라, 연락처, 위치, 마이크, 추적 권한을 요청하지 않습니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="storage">
+      <h2 id="storage">저장 및 보관</h2>
+      <p>OCR 텍스트, 태그, 설정은 로컬에 저장됩니다. 재구축 가능한 검색 색인은 Application Support에 있습니다. 이후 검사에서는 색인에서 제거한 스크린샷을 건너뜁니다. 데이터 관리에서 로컬 데이터를 지우면 SnapSort가 저장한 모든 항목이 제거됩니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="control">
+      <h2 id="control">사용자 제어</h2>
+      <p>사진 앱의 원본에 영향을 주지 않고 언제든지 SnapSort 색인에서 스크린샷을 제거하거나, 숨긴 스크린샷을 복원하거나, 검색 기록을 지우거나, 모든 로컬 SnapSort 데이터를 지울 수 있습니다.</p>
+    </section>
+
+    <section class="card" aria-labelledby="purchases">
+      <h2 id="purchases">구매</h2>
+      <p>SnapSort Pro는 App Store에서 처리 및 검증하는 선택적 일회성 인앱 구매입니다. SnapSort는 결제 정보를 받지 않습니다. 거래 검증은 StoreKit 2를 사용해 로컬에서 수행됩니다.</p>
+    </section>
+
+    <div class="card contact" aria-labelledby="contact">
+      <h2 id="contact">문의</h2>
+      <p>개인정보 관련 문의는 <a href="mailto:abanwang@163.com">abanwang@163.com</a>으로 이메일을 보내주세요.</p>
+    </div>
+
+    <footer>
+      <p>SnapSort는 개인 데이터를 판매하거나 공유하지 않습니다. · <a href="./support.html">지원</a></p>
+    </footer>
+  </main>
+</body>
+</html>
